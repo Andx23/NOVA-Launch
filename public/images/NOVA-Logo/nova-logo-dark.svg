@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120">
+  <g transform="translate(8 12)">
+    <path d="M8 0H88L80 88H0Z" fill="#F0644B"/>
+    <path d="M24 19H37L56 52V19H69V69H56L37 37V69H24Z" fill="#F7F4EC"/>
+  </g>
+  <text x="112" y="83" fill="#F7F4EC" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="-3">NOVA</text>
+  <circle cx="389" cy="35" r="2.5" fill="#F7F4EC"/>
+  <text x="396" y="39" fill="#F7F4EC" font-family="Arial, Helvetica, sans-serif" font-size="11">®</text>
+</svg>
